@@ -1,0 +1,16 @@
+{
+  "files": {
+    "main.css": "/LeelaPortfolio/static/css/main.7f7d2bd1.css",
+    "main.js": "/LeelaPortfolio/static/js/main.e704d468.js",
+    "static/js/453.fd2f0c4a.chunk.js": "/LeelaPortfolio/static/js/453.fd2f0c4a.chunk.js",
+    "static/media/profile.jpg": "/LeelaPortfolio/static/media/profile.17a81a43be1e2688418a.jpg",
+    "index.html": "/LeelaPortfolio/index.html",
+    "main.7f7d2bd1.css.map": "/LeelaPortfolio/static/css/main.7f7d2bd1.css.map",
+    "main.e704d468.js.map": "/LeelaPortfolio/static/js/main.e704d468.js.map",
+    "453.fd2f0c4a.chunk.js.map": "/LeelaPortfolio/static/js/453.fd2f0c4a.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.7f7d2bd1.css",
+    "static/js/main.e704d468.js"
+  ]
+}
