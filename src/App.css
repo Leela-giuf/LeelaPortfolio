@@ -1,0 +1,179 @@
+/* ================= BODY & BACKGROUND ================= */
+body {
+  margin: 0;
+  font-family: "Times New Roman", Times, serif;
+  color: white;
+  text-align: center;
+  background: linear-gradient(-45deg, #001f3f, #003566, #005f73, #0a9396, #94d2bd);
+  background-size: 400% 400%;
+  animation: gradientMove 12s ease infinite;
+}
+
+@keyframes gradientMove {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+/* ================= CONTAINER ================= */
+.portfolio-container {
+  width: 90%;
+  max-width: 900px;
+  margin: auto;
+  line-height: 1.6;
+}
+
+/* ================= PROFILE SECTION ================= */
+.profile-section {
+  text-align: center;
+  padding: 60px 20px;
+}
+
+.profile-img {
+  width: 180px;
+  border-radius: 50%;
+  border: 3px solid white;
+  margin-bottom: 20px;
+}
+
+.name {
+  letter-spacing: 4px;
+  font-size: 32px;
+  margin-bottom: 15px;
+}
+
+.about-text {
+  max-width: 600px;
+  margin: 0 auto 20px auto;
+  text-align: justify;
+}
+
+/* ================= CONTACT LINKS ================= */
+.contact-links {
+  margin: 20px 0;
+}
+
+.contact-links p {
+  margin: 5px 0;
+}
+
+/* Baby pink for all states of contact links */
+.contact-links a,
+.contact-links a:visited,
+.contact-links a:hover,
+.contact-links a:active,
+.contact-links a:focus {
+  color: #ffb6c1 !important; /* baby pink */
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.contact-links a:hover {
+  color: #ffc0cb !important; /* lighter pink on hover */
+  text-decoration: underline;
+}
+
+/* ================= SECTION STYLING ================= */
+.section {
+  margin: 40px 0;
+  padding: 20px;
+  background-color: rgba(0,0,0,0.2);
+  border-radius: 10px;
+}
+
+/* Justified text for main content */
+.portfolio-container p,
+.portfolio-container ul {
+  text-align: justify;
+}
+
+/* Center aligned sections (Contact, Courses, Languages, Interpersonal Skills) */
+.center-section p {
+  text-align: center;
+}
+
+/* Section titles */
+.section-title {
+  font-family: "Times New Roman";
+  color: black;
+  font-size: 22px;
+  background-color: #e6e6e6;
+  padding: 5px 10px;
+  display: inline-block;
+  margin-bottom: 15px;
+}
+
+/* ================= SKILLS ================= */
+.skills-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 40px;
+  justify-content: center;
+  margin-top: 20px;
+}
+
+.skill-item {
+  text-align: center;
+}
+
+.skill-item p {
+  margin-top: 8px;
+}
+
+/* ================= RESUME BUTTON ================= */
+.resume-btn {
+  padding: 12px 25px;
+  font-size: 16px;
+  background-color: white;
+  color: #0b1c2d;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  margin-top: 20px;
+}
+
+.resume-btn:hover {
+  background-color: #4facfe;
+  color: white;
+}
+
+/* ================= CONTACT FORM ================= */
+.contact-form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  max-width: 400px;
+  margin: 20px auto 40px auto;
+}
+
+.contact-form input,
+.contact-form textarea {
+  padding: 10px;
+  border-radius: 5px;
+  border: none;
+}
+
+.contact-form button {
+  padding: 12px;
+  border-radius: 5px;
+  border: none;
+  background-color: white;
+  color: #0b1c2d;
+  cursor: pointer;
+}
+
+.contact-form button:hover {
+  background-color: #4facfe;
+  color: white;
+}
+
+/* ================= LINKS ================= */
+.linkedin {
+  color: #ffb6c1; /* Baby pink */
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.linkedin:hover {
+  color: #ffc0cb;
+}

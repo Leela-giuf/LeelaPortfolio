@@ -1,0 +1,72 @@
+body{
+margin:0;
+font-family:"Times New Roman";
+color:white;
+}
+
+.container{
+text-align:center;
+padding:40px;
+
+background: linear-gradient(-45deg,#0f2027,#203a43,#2c5364,#1c1c3c);
+background-size:400% 400%;
+animation: gradient 10s ease infinite;
+}
+
+@keyframes gradient{
+0%{background-position:0% 50%;}
+50%{background-position:100% 50%;}
+100%{background-position:0% 50%;}
+}
+
+.profile-img{
+width:160px;
+border-radius:50%;
+margin-bottom:20px;
+}
+
+.about{
+max-width:700px;
+margin:auto;
+}
+
+.skills-grid{
+display:flex;
+justify-content:center;
+gap:40px;
+flex-wrap:wrap;
+margin-top:20px;
+}
+
+.skill img{
+width:60px;
+}
+
+.linkedin-btn{
+background:#ffc0cb;
+padding:10px 20px;
+border-radius:20px;
+text-decoration:none;
+color:black;
+font-weight:bold;
+display:inline-block;
+margin:10px;
+}
+
+.resume-btn{
+padding:10px 20px;
+font-size:16px;
+cursor:pointer;
+}
+
+input,textarea{
+display:block;
+margin:10px auto;
+padding:10px;
+width:300px;
+}
+
+button{
+padding:10px 20px;
+cursor:pointer;
+}
